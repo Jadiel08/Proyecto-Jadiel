@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi web</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+<h1>Hola mundo</h1> 
+
+<form action="procesar.php" method="POST">
+<li>
+<label>Nombre:</label>
+<input type="text" name="Nombre">
+</li>
+<li>
+<label>Edad:</label>
+<input type="number" name="edad">
+</li>
+<button type="submit"> Enviar al servidor</button>
+</form>
+
+<div class="product-card">
+
+    <!-- Imagen -->
+    <div class="image-card" id="carImage" 
+    style="background-image: url('https://cdn.pixabay.com/photo/2012/05/29/00/43/car-49278_1280.jpg'); 
+           width:300px; height:180px; background-size:cover; background-position:center;">
+    </div>
+
+    <h2>Mercedez Benz C300</h2>
+
+    <div class="colors">
+        <span class="red-btn">Rojo</span>
+        <span class="gray-btn">Gris</span>
+    </div>
+
+    <button id="cartButton">Agregar al carrito</button>
+</div>
+
+<!-- SCRIPT -->
+<script>
+    const imageCard = document.getElementById("carImage");
+    const redBtn = document.querySelector(".red-btn");
+    const grayBtn = document.querySelector(".gray-btn");
+
+    // Imagen roja
+    redBtn.addEventListener("click", function() {
+        imageCard.style.backgroundImage = "url('https://cdn.pixabay.com/photo/2017/03/27/14/56/car-2179220_1280.jpg')";
+    });
+
+    // Imagen gris
+    grayBtn.addEventListener("click", function() {
+        imageCard.style.backgroundImage = "url('https://cdn.pixabay.com/photo/2012/05/29/00/43/car-49278_1280.jpg')";
+    });
+</script>
+
+</body>
+</html>
